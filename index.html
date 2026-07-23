@@ -5,29 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eesha Emaan — Data Scientist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:wght@500;600;700;800&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet">
 <style>
   :root {
-    /* Dark grey, MAROON, BLUE SKY & cream — all pink replaced with blues */
-    --bg: #1e1c1b;
-    --bg2: #262320;
-    --bg3: #c9a063;
-    --border: rgba(52, 104, 186, 0.4);    /* navy-blue border */
-    --text: #f5f0e6;
-    --text-dim: #cfc7b8;
-    --accent: #1f4b8a;                   /* deep navy */
-    --accent2: #6b9fd4;                  /* sky blue */
-    --accent3: #12315f;                  /* darker navy */
-    --card: #304e63;                     /* KEPT original maroon/card */
-    --card-hover: #1f4b8a;
-    --glow: rgba(52, 104, 186, 0.3);     /* blue glow */
-    --tag-bg: #f0e6d2;
-    --tag-border: rgba(77, 0, 0, 0.3);
-    --shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
-    --box-heading: #8bb9e6;              /* sky-blue heading inside cards */
-    --box-text: #f5f0e6;
-    --box-border: rgba(52, 104, 186, 0.45);
-    --pill-text: #b88585;
+    /* Olive green + cream — matches the reference sample exactly */
+    --bg: #6f7548;              /* olive green background */
+    --bg2: #656b41;             /* slightly deeper olive for alternating sections */
+    --bg3: #838a5c;             /* lighter olive for subtle contrast */
+    --border: rgba(245, 236, 217, 0.25);
+    --text: #f6ecd9;            /* cream */
+    --text-dim: rgba(246, 236, 217, 0.72);
+    --accent: #f6ecd9;          /* cream used for headings/links */
+    --accent2: #f6ecd9;
+    --accent3: #e7d9b8;         /* slightly deeper cream for hover states */
+    --card: rgba(246, 236, 217, 0.07);
+    --card-hover: rgba(246, 236, 217, 0.12);
+    --glow: rgba(246, 236, 217, 0.12);
+    --tag-bg: rgba(246, 236, 217, 0.1);
+    --tag-border: rgba(246, 236, 217, 0.32);
+    --shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+    --box-heading: #f6ecd9;
+    --box-text: rgba(246, 236, 217, 0.88);
+    --box-border: rgba(246, 236, 217, 0.25);
+    --pill-text: #f6ecd9;
+    --line: rgba(246, 236, 217, 0.55);
   }
 
   *,
@@ -70,7 +71,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgba(30, 28, 27, 0.9);
+    background: rgba(111, 117, 72, 0.92);
     backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border);
   }
@@ -85,7 +86,7 @@
   }
 
   .nav-logo span {
-    color: var(--accent2);   /* sky blue */
+    color: var(--accent3);
     font-weight: 800;
   }
 
@@ -103,12 +104,13 @@
     color: var(--text-dim);
     text-decoration: none;
     letter-spacing: 0.02em;
+    text-transform: uppercase;
     transition: color 0.2s;
   }
 
   .nav-links a:hover,
   .nav-links a.active {
-    color: var(--accent2);  /* sky blue */
+    color: var(--accent3);
   }
 
   .hamburger {
@@ -134,37 +136,26 @@
     align-items: center;
     padding: 100px 2rem 5rem;
     position: relative;
+    overflow: hidden;
   }
 
-  .orb {
+  /* Geometric line-art decoration, echoing the reference sample */
+  .hero-lineart {
     position: absolute;
-    border-radius: 50%;
-    filter: blur(90px);
-    opacity: 0.15;
-    animation: drift 16s infinite alternate;
+    right: -4%;
+    bottom: 0;
+    width: 46%;
+    min-width: 380px;
+    max-width: 620px;
     z-index: 0;
+    opacity: 0.9;
+    pointer-events: none;
   }
 
-  .orb1 {
-    width: 500px;
-    height: 500px;
-    background: #1f4b8a;   /* navy */
-    top: -120px;
-    right: -80px;
-  }
-
-  .orb2 {
-    width: 350px;
-    height: 350px;
-    background: #6b9fd4;   /* sky blue */
-    bottom: 10px;
-    left: 5%;
-    animation-delay: 2s;
-  }
-
-  @keyframes drift {
-    from { transform: translate(0, 0) scale(1); }
-    to { transform: translate(15px, 20px) scale(1.04); }
+  .hero-lineart svg {
+    width: 100%;
+    height: auto;
+    display: block;
   }
 
   .hero-grid {
@@ -197,8 +188,8 @@
     height: 120px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid var(--accent2);  /* sky blue */
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    border: 3px solid var(--text);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
     background: var(--bg2);
     transition: transform 0.3s ease;
   }
@@ -208,49 +199,66 @@
   }
 
   .hero-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.7rem;
-    color: var(--accent2);   /* sky blue */
-    letter-spacing: 0.1em;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-dim);
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-rule {
+    display: none;
   }
 
   h1 {
-    font-family: 'Dancing Script', cursive;
-    font-size: clamp(3.4rem, 8.5vw, 5.8rem);
-    font-weight: 700;
-    letter-spacing: 0;
-    margin-bottom: 0.2rem;
-    line-height: 1.15;
-    color: var(--accent);    /* navy */
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 7vw, 4.6rem);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin-bottom: 0.7rem;
+    line-height: 1.1;
+    color: var(--text);
   }
 
   h1 .name-accent {
-    color: var(--accent2);   /* sky blue */
+    color: var(--text);
   }
 
   .hero-title-line {
-    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    font-size: clamp(0.85rem, 2vw, 1rem);
     font-weight: 600;
-    color: var(--accent2);   /* sky blue */
+    color: var(--text-dim);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+  }
+
+  .hero-title-line.italic {
+    font-style: italic;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0.01em;
+    color: var(--text);
+    font-size: clamp(1rem, 2.3vw, 1.25rem);
   }
 
   .hero-bio {
     font-size: 1rem;
     color: var(--box-text);
-    max-width: 100%;
-    margin: 1.5rem 0 2rem 0;
-    line-height: 1.75;
+    max-width: 620px;
+    margin: 1.8rem 0 2rem 0;
+    line-height: 1.8;
     background: var(--card);
     padding: 1.4rem 1.8rem;
-    border-radius: 24px;
+    border-radius: 4px;
     border: 1px solid var(--box-border);
   }
 
   .hero-bio strong {
-    color: var(--box-heading);   /* sky blue heading */
-    font-weight: 600;
+    color: var(--box-heading);
+    font-weight: 700;
   }
 
   .hero-cta {
@@ -264,20 +272,23 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.75rem 1.7rem;
-    background: var(--accent);    /* navy */
-    color: white;
-    border: none;
-    border-radius: 40px;
-    font-weight: 600;
-    font-size: 0.9rem;
+    padding: 0.75rem 1.8rem;
+    background: var(--text);
+    color: var(--bg);
+    border: 1px solid var(--text);
+    border-radius: 2px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
     cursor: pointer;
     text-decoration: none;
     transition: all 0.2s ease;
   }
 
   .btn-primary:hover {
-    background: var(--accent3);   /* darker navy */
+    background: transparent;
+    color: var(--text);
     transform: translateY(-2px);
   }
 
@@ -285,22 +296,23 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.75rem 1.7rem;
+    padding: 0.75rem 1.8rem;
     background: transparent;
     color: var(--text);
     border: 1px solid var(--border);
-    border-radius: 40px;
-    font-weight: 500;
-    font-size: 0.9rem;
+    border-radius: 2px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
     cursor: pointer;
     text-decoration: none;
     transition: all 0.2s;
   }
 
   .btn-outline:hover {
-    border-color: var(--accent2);
-    color: var(--accent2);
-    background: rgba(107, 159, 212, 0.08);
+    border-color: var(--text);
+    background: rgba(246, 236, 217, 0.08);
   }
 
   .hero-stats {
@@ -312,17 +324,19 @@
   }
 
   .stat-num {
+    font-family: 'Playfair Display', serif;
     font-size: 1.8rem;
     font-weight: 800;
-    color: var(--accent);    /* navy */
+    color: var(--text);
     line-height: 1;
   }
 
   .stat-label {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Inter', sans-serif;
     font-size: 0.7rem;
-    color: var(--accent2);   /* sky blue */
-    letter-spacing: 0.02em;
+    color: var(--text-dim);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
   }
 
   section {
@@ -336,20 +350,22 @@
   }
 
   .section-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.7rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
     letter-spacing: 0.12em;
-    color: var(--accent2);   /* sky blue */
-    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--text-dim);
+    margin-bottom: 0.6rem;
   }
 
   h2 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(1.8rem, 4.2vw, 2.8rem);
-    font-weight: 700;
+    font-size: clamp(1.8rem, 4.2vw, 2.6rem);
+    font-weight: 800;
     letter-spacing: -0.01em;
     margin-bottom: 1rem;
-    color: var(--accent);    /* navy */
+    color: var(--text);
   }
 
   .section-desc {
@@ -381,7 +397,7 @@
   .about-card {
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 18px;
+    border-radius: 4px;
     padding: 1rem 1.3rem;
     display: flex;
     gap: 1rem;
@@ -391,7 +407,7 @@
   }
 
   .about-card:hover {
-    border-color: var(--box-heading);
+    border-color: var(--text);
     background: var(--card-hover);
     transform: translateX(4px);
   }
@@ -400,7 +416,8 @@
     width: 40px;
     height: 40px;
     background: var(--tag-bg);
-    border-radius: 12px;
+    border: 1px solid var(--box-border);
+    border-radius: 4px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -408,8 +425,9 @@
   }
 
   .about-card h4 {
-    color: var(--box-heading);    /* sky blue */
+    color: var(--box-heading);
     font-family: 'Playfair Display', serif;
+    font-weight: 700;
   }
 
   .about-card p {
@@ -423,9 +441,12 @@
   }
 
   .skill-category h3 {
-    font-size: 0.8rem;
-    font-family: 'JetBrains Mono', monospace;
-    color: var(--accent);    /* navy */
+    font-size: 0.78rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text);
     margin-bottom: 0.7rem;
   }
 
@@ -439,19 +460,19 @@
     padding: 0.35rem 0.9rem;
     background: var(--tag-bg);
     border: 1px solid var(--tag-border);
-    border-radius: 40px;
+    border-radius: 2px;
     font-size: 0.75rem;
     font-family: 'JetBrains Mono', monospace;
     color: var(--pill-text);
     transition: 0.2s;
     cursor: default;
-    font-weight: 600;
+    font-weight: 500;
   }
 
   .tag:hover {
-    background: var(--accent);    /* navy */
-    color: white;
-    border-color: var(--accent);
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
   }
 
   /* --- EXPERIENCE SECTION --- */
@@ -464,16 +485,16 @@
   .exp-card {
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 24px;
+    border-radius: 4px;
     padding: 1.8rem 2rem;
     transition: all 0.25s;
     box-shadow: var(--shadow);
   }
 
   .exp-card:hover {
-    border-color: var(--box-heading);
+    border-color: var(--text);
     transform: translateY(-3px);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
   }
 
   .exp-header {
@@ -488,7 +509,7 @@
   .exp-company {
     font-weight: 700;
     font-size: 1.25rem;
-    color: var(--box-heading);    /* sky blue */
+    color: var(--box-heading);
     font-family: 'Playfair Display', serif;
   }
 
@@ -499,17 +520,21 @@
 
   .exp-role {
     font-size: 0.95rem;
-    font-weight: 600;
+    font-weight: 500;
+    font-style: italic;
     color: var(--box-heading);
+    font-family: 'Playfair Display', serif;
   }
 
   .exp-date {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Inter', sans-serif;
     font-size: 0.7rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
     color: var(--pill-text);
     background: var(--tag-bg);
-    padding: 0.2rem 0.8rem;
-    border-radius: 30px;
+    padding: 0.3rem 0.9rem;
+    border-radius: 2px;
     border: 1px solid var(--tag-border);
     white-space: nowrap;
     font-weight: 600;
@@ -542,7 +567,7 @@
   }
 
   .exp-highlights li::before {
-    content: '▸';
+    content: '—';
     position: absolute;
     left: 0;
     color: var(--box-heading);
@@ -560,11 +585,11 @@
     padding: 0.2rem 0.7rem;
     background: var(--tag-bg);
     border: 1px solid var(--tag-border);
-    border-radius: 30px;
+    border-radius: 2px;
     font-size: 0.65rem;
     font-family: 'JetBrains Mono', monospace;
     color: var(--pill-text);
-    font-weight: 600;
+    font-weight: 500;
   }
 
   .projects-grid {
@@ -576,22 +601,23 @@
   .project-card {
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 24px;
+    border-radius: 4px;
     padding: 1.6rem;
     transition: all 0.25s;
     box-shadow: var(--shadow);
   }
 
   .project-card:hover {
-    border-color: var(--box-heading);
+    border-color: var(--text);
     transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
   }
 
   .project-number {
+    font-family: 'Playfair Display', serif;
     font-size: 2rem;
     font-weight: 800;
-    color: rgba(107, 159, 212, 0.25);  /* sky blue with alpha */
+    color: rgba(246, 236, 217, 0.25);
     margin-bottom: 0.3rem;
     line-height: 1;
   }
@@ -600,7 +626,7 @@
     font-weight: 700;
     font-size: 1.2rem;
     margin-bottom: 0.6rem;
-    color: var(--box-heading);    /* sky blue */
+    color: var(--box-heading);
     font-family: 'Playfair Display', serif;
   }
 
@@ -616,19 +642,19 @@
     font-size: 0.65rem;
     background: var(--tag-bg);
     padding: 0.2rem 0.6rem;
-    border-radius: 30px;
+    border-radius: 2px;
     border: 1px solid var(--tag-border);
     color: var(--pill-text);
     display: inline-block;
     margin-right: 0.4rem;
     margin-bottom: 0.3rem;
-    font-weight: 600;
+    font-weight: 500;
   }
 
   .project-github-link {
-    background: rgba(255, 255, 255, 0.06);
+    background: rgba(246, 236, 217, 0.05);
     border: 1px solid var(--box-border);
-    border-radius: 18px;
+    border-radius: 4px;
     padding: 0.8rem 1rem;
     margin-bottom: 1rem;
     display: flex;
@@ -641,8 +667,8 @@
   }
 
   .project-github-link:hover {
-    border-color: var(--box-heading);
-    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--text);
+    background: rgba(246, 236, 217, 0.1);
     transform: translateX(4px);
   }
 
@@ -651,7 +677,8 @@
     width: 38px;
     height: 38px;
     background: var(--tag-bg);
-    border-radius: 12px;
+    border: 1px solid var(--box-border);
+    border-radius: 4px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -666,7 +693,7 @@
   .cert-card {
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 18px;
+    border-radius: 4px;
     padding: 1rem 1.2rem;
     display: flex;
     gap: 0.8rem;
@@ -679,9 +706,9 @@
   }
 
   .cert-card:hover {
-    border-color: var(--box-heading);
+    border-color: var(--text);
     transform: translateX(4px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
   }
 
   .cert-icon {
@@ -690,14 +717,14 @@
 
   .cert-card h4 {
     font-size: 0.9rem;
-    font-weight: 600;
+    font-weight: 700;
     color: var(--box-heading);
     font-family: 'Playfair Display', serif;
   }
 
   .cert-card p {
     font-size: 0.7rem;
-    color: var(--box-heading);
+    color: var(--text-dim);
     margin-top: 0.2rem;
   }
 
@@ -710,7 +737,7 @@
   .achieve-item {
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 18px;
+    border-radius: 4px;
     padding: 1.1rem 1.4rem;
     display: flex;
     gap: 1rem;
@@ -730,7 +757,7 @@
   .github-section {
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 28px;
+    border-radius: 4px;
     padding: 2rem;
     text-align: center;
     box-shadow: var(--shadow);
@@ -744,7 +771,7 @@
 
   .github-img {
     max-width: 100%;
-    border-radius: 16px;
+    border-radius: 4px;
     margin-top: 1rem;
     border: 1px solid var(--box-border);
   }
@@ -767,7 +794,7 @@
     padding: 0.8rem 1.2rem;
     background: var(--card);
     border: 1px solid var(--box-border);
-    border-radius: 18px;
+    border-radius: 4px;
     text-decoration: none;
     color: var(--box-text);
     font-size: 0.9rem;
@@ -776,17 +803,18 @@
   }
 
   .contact-link:hover {
-    border-color: var(--box-heading);
+    border-color: var(--text);
     color: var(--box-heading);
     transform: translateX(8px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
   }
 
   .contact-link-icon {
     width: 38px;
     height: 38px;
     background: var(--tag-bg);
-    border-radius: 12px;
+    border: 1px solid var(--box-border);
+    border-radius: 4px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -817,10 +845,9 @@
     top: 68px;
     left: 0;
     height: 3px;
-    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    background: var(--text);
     width: 0%;
     z-index: 99;
-    border-radius: 0 2px 2px 0;
   }
 
   @media (max-width: 900px) {
@@ -837,6 +864,10 @@
     }
     .hero-side-image {
       align-self: flex-start;
+    }
+    .hero-lineart {
+      opacity: 0.35;
+      width: 60%;
     }
   }
 
@@ -878,7 +909,7 @@
 <body>
   <div class="scroll-progress" id="scrollProgress"></div>
   <nav>
-    <a href="#hero" class="nav-logo">EE<span> :)</span></a>
+    <a href="#hero" class="nav-logo">EE<span> : )</span></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -894,15 +925,36 @@
   </nav>
 
   <section id="hero">
-    <div class="orb orb1"></div>
-    <div class="orb orb2"></div>
+    <div class="hero-lineart" aria-hidden="true">
+      <svg viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <!-- large outlined circle -->
+        <circle cx="330" cy="260" r="220" stroke="var(--line)" stroke-width="1.5" opacity="0.9"/>
+        <!-- smaller offset circle -->
+        <circle cx="220" cy="170" r="110" stroke="var(--line)" stroke-width="1.5" opacity="0.8"/>
+        <!-- thin connecting ring -->
+        <circle cx="330" cy="260" r="150" stroke="var(--line)" stroke-width="1" opacity="0.5"/>
+        <!-- diagonal accent line -->
+        <line x1="60" y1="470" x2="480" y2="60" stroke="var(--line)" stroke-width="1" opacity="0.6"/>
+        <!-- dot grid -->
+        <g fill="var(--line)" opacity="0.7">
+          <circle cx="410" cy="110" r="2.5"/>
+          <circle cx="440" cy="140" r="2.5"/>
+          <circle cx="470" cy="170" r="2.5"/>
+          <circle cx="440" cy="200" r="2.5"/>
+          <circle cx="410" cy="170" r="2.5"/>
+          <circle cx="380" cy="140" r="2.5"/>
+        </g>
+        <!-- small solid dot accent -->
+        <circle cx="330" cy="260" r="5" fill="var(--line)"/>
+      </svg>
+    </div>
     <div class="hero-grid">
       <div class="hero-content fade-in">
         <div class="hero-header-row">
           <div class="hero-titles">
-            <div class="hero-label">open for related opportunities</div>
-            <h1>Eesha <span class="name-accent">Emaan</span></h1>
-            <div class="hero-title-line">Data Scientist</div>
+            <div class="hero-label">Open for related opportunities</div>
+            <h1>Hi, I'm <span class="name-accent">Eesha</span></h1>
+            <div class="hero-title-line italic">Data Scientist</div>
           </div>
           <div class="hero-side-image">
             <img src="Eesha_picture.png" alt="Eesha Emaan" class="hero-avatar" onerror="this.src='https://placehold.co/120x120?text=EE'">
@@ -1028,7 +1080,7 @@
       </div>
       <div class="skills-grid fade-in">
         <div class="skill-category">
-          <h3>🔷 data science</h3>
+          <h3>Data Science</h3>
           <div class="tags">
             <span class="tag">Python</span>
             <span class="tag">SQL</span>
@@ -1044,7 +1096,7 @@
           </div>
         </div>
         <div class="skill-category">
-          <h3>🔷 database & engineering</h3>
+          <h3>Database & Engineering</h3>
           <div class="tags">
             <span class="tag">MySQL</span>
             <span class="tag">SQL Server (SSMS)</span>
@@ -1064,7 +1116,7 @@
           </div>
         </div>
         <div class="skill-category">
-          <h3>🔷 viz & tools</h3>
+          <h3>Viz & Tools</h3>
           <div class="tags">
             <span class="tag">Tableau</span>
             <span class="tag">Power BI</span>
@@ -1081,7 +1133,7 @@
           </div>
         </div>
         <div class="skill-category">
-          <h3>🔷 quality & process</h3>
+          <h3>Quality & Process</h3>
           <div class="tags">
             <span class="tag">QA & Data Validation</span>
             <span class="tag">Defect Tracking</span>
@@ -1090,7 +1142,7 @@
           </div>
         </div>
         <div class="skill-category">
-          <h3>🔷 soft skills</h3>
+          <h3>Soft Skills</h3>
           <div class="tags">
             <span class="tag">Communication</span>
             <span class="tag">Teamwork</span>
@@ -1189,10 +1241,10 @@
         <p class="section-desc">Courses that deepened my data skills — click to verify.</p>
       </div>
       <div class="cert-grid fade-in">
-        <a href="https://www.coursera.org/account/accomplishments/specialization/2QUC4312S1GK" target="_blank" class="cert-card"><div class="cert-icon">📘</div><div><span style="font-size:0.7rem;color:var(--box-heading)">IBM</span><h4>Data Science Professional Certificate</h4><p>🔹 Click to verify →</p></div></a>
-        <a href="https://www.coursera.org/account/accomplishments/verify/Q29QHEUFXJAB" target="_blank" class="cert-card"><div class="cert-icon">🤖</div><div><span style="font-size:0.7rem;color:var(--box-heading)">DeepLearning.AI</span><h4>Supervised Machine Learning</h4><p>🔹 Click to verify →</p></div></a>
-        <a href="https://www.credly.com/badges/4a83131c-2d61-4d22-9005-d23940660c03/linked_in_profile" target="_blank" class="cert-card"><div class="cert-icon">📄</div><div><span style="font-size:0.7rem;color:var(--box-heading)">Microsoft</span><h4>Office Specialist: Word Associate</h4><p>🔹 Click to verify →</p></div></a>
-        <a href="https://www.credly.com/badges/2c144fd9-7d9d-4e03-a207-b92e9eb30d30/linked_in_profile" target="_blank" class="cert-card"><div class="cert-icon">📊</div><div><span style="font-size:0.7rem;color:var(--box-heading)">Microsoft</span><h4>Office Specialist: PowerPoint Associate</h4><p>🔹 Click to verify →</p></div></a>
+        <a href="https://www.coursera.org/account/accomplishments/specialization/2QUC4312S1GK" target="_blank" class="cert-card"><div class="cert-icon">📘</div><div><span style="font-size:0.7rem;color:var(--text-dim)">IBM</span><h4>Data Science Professional Certificate</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.coursera.org/account/accomplishments/verify/Q29QHEUFXJAB" target="_blank" class="cert-card"><div class="cert-icon">🤖</div><div><span style="font-size:0.7rem;color:var(--text-dim)">DeepLearning.AI</span><h4>Supervised Machine Learning</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.credly.com/badges/4a83131c-2d61-4d22-9005-d23940660c03/linked_in_profile" target="_blank" class="cert-card"><div class="cert-icon">📄</div><div><span style="font-size:0.7rem;color:var(--text-dim)">Microsoft</span><h4>Office Specialist: Word Associate</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.credly.com/badges/2c144fd9-7d9d-4e03-a207-b92e9eb30d30/linked_in_profile" target="_blank" class="cert-card"><div class="cert-icon">📊</div><div><span style="font-size:0.7rem;color:var(--text-dim)">Microsoft</span><h4>Office Specialist: PowerPoint Associate</h4><p>Click to verify →</p></div></a>
       </div>
     </div>
   </section>
@@ -1218,7 +1270,7 @@
       <div class="github-section fade-in">
         <h3 style="font-size:1.3rem;">@eeshaemaan</h3>
         <p>Explore my repos, contributions, and side projects.</p>
-        <img class="github-img" src="https://github-readme-stats.vercel.app/api?username=eeshaemaan&show_icons=true&theme=default&hide_border=true&bg_color=c9a063&title_color=4d0000&icon_color=4d0000&text_color=12203a" alt="GitHub Stats" onerror="this.style.display='none'" />
+        <img class="github-img" src="https://github-readme-stats.vercel.app/api?username=eeshaemaan&show_icons=true&theme=default&hide_border=true&bg_color=6f7548&title_color=f6ecd9&icon_color=f6ecd9&text_color=f6ecd9" alt="GitHub Stats" onerror="this.style.display='none'" />
         <br><br>
         <a href="https://github.com/eeshaemaan" target="_blank" class="btn-primary" style="display:inline-flex;">View GitHub Profile</a>
       </div>
