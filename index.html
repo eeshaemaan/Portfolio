@@ -1,34 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add('js')</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eesha Emaan — Data Scientist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600&family=Lobster+Two:ital,wght@1,700&display=swap" rel="stylesheet">
 <style>
   :root {
     /* Olive green + cream — matches the reference sample exactly */
-    --bg: #6f7548;              /* olive green background */
-    --bg2: #656b41;             /* slightly deeper olive for alternating sections */
-    --bg3: #838a5c;             /* lighter olive for subtle contrast */
-    --border: rgba(245, 236, 217, 0.25);
-    --text: #f6ecd9;            /* cream */
-    --text-dim: rgba(246, 236, 217, 0.72);
-    --accent: #f6ecd9;          /* cream used for headings/links */
-    --accent2: #f6ecd9;
-    --accent3: #e7d9b8;         /* slightly deeper cream for hover states */
-    --card: rgba(246, 236, 217, 0.07);
-    --card-hover: rgba(246, 236, 217, 0.12);
-    --glow: rgba(246, 236, 217, 0.12);
-    --tag-bg: rgba(246, 236, 217, 0.1);
-    --tag-border: rgba(246, 236, 217, 0.32);
+    --bg: #222222;              /* olive green background */
+    --bg2: #1b1b1b;             /* slightly deeper olive for alternating sections */
+    --bg3: #2c2c2c;             /* lighter olive for subtle contrast */
+    --border: rgba(226, 201, 168, 0.25);
+    --text: #e2c9a8;            /* cream */
+    --text-dim: rgba(226, 201, 168, 0.9);
+    --forest: #1e4939;
+    --accent: #e2c9a8;          /* cream used for headings/links */
+    --accent2: #e2c9a8;
+    --accent3: #d3b690;         /* slightly deeper cream for hover states */
+    --card: rgba(30, 73, 57, 0.45);
+    --card-hover: rgba(30, 73, 57, 0.7);
+    --glow: rgba(226, 201, 168, 0.12);
+    --tag-bg: rgba(226, 201, 168, 0.1);
+    --tag-border: rgba(226, 201, 168, 0.32);
     --shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
-    --box-heading: #f6ecd9;
-    --box-text: rgba(246, 236, 217, 0.88);
-    --box-border: rgba(246, 236, 217, 0.25);
-    --pill-text: #f6ecd9;
-    --line: rgba(246, 236, 217, 0.55);
+    --box-heading: #e2c9a8;
+    --box-text: rgba(226, 201, 168, 0.88);
+    --box-border: rgba(226, 201, 168, 0.25);
+    --pill-text: #e2c9a8;
+    --line: rgba(226, 201, 168, 0.55);
   }
 
   *,
@@ -71,7 +73,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgba(111, 117, 72, 0.92);
+    background: rgba(34, 34, 34, 0.92);
     backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border);
   }
@@ -312,7 +314,7 @@
 
   .btn-outline:hover {
     border-color: var(--text);
-    background: rgba(246, 236, 217, 0.08);
+    background: rgba(226, 201, 168, 0.08);
   }
 
   .hero-stats {
@@ -567,7 +569,7 @@
   }
 
   .exp-highlights li::before {
-    content: '—';
+    content: '✿';
     position: absolute;
     left: 0;
     color: var(--box-heading);
@@ -617,7 +619,7 @@
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
     font-weight: 800;
-    color: rgba(246, 236, 217, 0.25);
+    color: rgba(226, 201, 168, 0.25);
     margin-bottom: 0.3rem;
     line-height: 1;
   }
@@ -652,7 +654,7 @@
   }
 
   .project-github-link {
-    background: rgba(246, 236, 217, 0.05);
+    background: rgba(226, 201, 168, 0.05);
     border: 1px solid var(--box-border);
     border-radius: 4px;
     padding: 0.8rem 1rem;
@@ -668,7 +670,7 @@
 
   .project-github-link:hover {
     border-color: var(--text);
-    background: rgba(246, 236, 217, 0.1);
+    background: rgba(226, 201, 168, 0.1);
     transform: translateX(4px);
   }
 
@@ -904,9 +906,161 @@
       white-space: normal;
     }
   }
+
+  /* ===== EDITORIAL LAYER ===== */
+  section { scroll-margin-top: 60px; overflow: hidden; }
+  .ico { width: 20px; height: 20px; fill: none; stroke: var(--text); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .about-card-icon, .project-github-icon, .contact-link-icon { flex: none; }
+  .cert-icon .ico, .achieve-icon .ico { width: 28px; height: 28px; }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
+  .section-label::before { content: '✿ '; }
+  h1 { font-style: normal; }
+  .exp-date { font-family: 'JetBrains Mono', monospace; white-space: normal; font-weight: 500; }
+  .hero-bio, .about-text, .project-points { list-style: none; }
+  .hero-bio li, .about-text li, .project-points li { position: relative; padding-left: 1.2rem; }
+  .hero-bio li::before, .about-text li::before, .project-points li::before { content: '✿'; position: absolute; left: 0; font-size: .65em; top: .35em; line-height: 2; }
+  .hero-bio { line-height: 1.9; font-size: .93rem; border-left: 3px solid var(--forest); }
+  .about-text li { margin-bottom: .6rem; }
+  .project-points { font-size: .82rem; color: var(--box-text); margin-bottom: 1rem; }
+  .project-points li { margin-bottom: .25rem; }
+  .project-card { display: flex; flex-direction: column; }
+  .project-card[hidden] { display: none; }
+  .project-github-link { margin-top: auto; }
+  .projects-grid { grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); }
+  .cert-grid { grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); }
+  .exp-company { line-height: 1.35; }
+  .exp-highlights { margin-top: .8rem; }
+  .cert-badge { display: inline-block; margin-top: 1rem; padding: .35rem .9rem; border: 1px solid var(--text); border-radius: 99px; color: var(--text); text-decoration: none; font: 500 .68rem 'JetBrains Mono', monospace; }
+  .cert-badge:hover { background: var(--text); color: var(--forest); }
+
+  .hero-lineart { opacity: 1; bottom: -2%; right: -2%; color: var(--text); }
+  .hero-lineart svg { overflow: visible; }
+  .hero-content { max-width: 660px; }
+  .px { transition: transform .35s ease-out; }
+  .sway { transform-box: fill-box; transform-origin: center; animation: sway 9s ease-in-out infinite alternate; }
+  .s2 { animation-delay: -3s; } .s3 { animation-delay: -6s; }
+  @keyframes sway { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+  .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+  .t2 { animation-delay: -1s; } .t3 { animation-delay: -2.1s; }
+  @keyframes twinkle { 50% { opacity: .2; } }
+
+  .divider { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: .8rem; color: var(--accent3); opacity: .75; }
+  .divider svg { width: 30px; height: 30px; }
+  .divider i { width: 70px; height: 1px; background: var(--line); }
+  .sprig { position: absolute; top: 0; right: 0; width: 120px; height: 120px; fill: none; stroke: var(--text); color: var(--text); stroke-width: 1; opacity: .45; pointer-events: none; }
+  .section-inner { position: relative; z-index: 1; }
+
+  .filters { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.8rem; }
+  .filters button { font: 500 .72rem 'JetBrains Mono', monospace; color: var(--text); background: transparent; border: 1px solid var(--tag-border); border-radius: 99px; padding: .55rem 1.1rem; cursor: pointer; transition: background .2s, color .2s; }
+  .filters button[aria-pressed="true"] { background: var(--text); color: var(--forest); border-color: var(--text); }
+  .pop { animation: pop .4s ease both; }
+  @keyframes pop { from { opacity: 0; scale: .96; } }
+
+  /* fade uses `translate` so it never fights the tilt `transform` */
+  .fade-in, .fade-in.visible { opacity: 1; transform: none; }
+  .js .fade-in { opacity: 0; translate: 0 20px; transition: opacity .7s, translate .7s, transform .2s ease-out, border-color .2s, box-shadow .2s; }
+  .js .fade-in.visible { opacity: 1; translate: 0 0; }
+  .project-card.tilt:hover, .exp-card.tilt:hover, .cert-card.tilt:hover { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px); }
+  .petal { position: fixed; z-index: 150; width: 11px; height: 11px; pointer-events: none; color: var(--text); animation: petal .8s ease-out forwards; }
+  @keyframes petal { to { transform: translate(var(--dx), var(--dy)) rotate(120deg) scale(.3); opacity: 0; } }
+
+  .contact-link { font-family: 'Inter', sans-serif; text-align: left; cursor: pointer; width: 100%; overflow-wrap: anywhere; }
+  .hint { margin-left: auto; font: .65rem 'JetBrains Mono', monospace; white-space: nowrap; }
+  .mail-alt { color: var(--text); font-size: .78rem; align-self: flex-start; }
+  .toast { position: fixed; left: 50%; bottom: 28px; z-index: 200; translate: -50% 20px; opacity: 0; visibility: hidden; background: var(--text); color: var(--forest); border-radius: 99px; padding: .7rem 1.4rem; font-weight: 600; font-size: .85rem; box-shadow: var(--shadow); transition: .3s; white-space: nowrap; max-width: 94vw; }
+  .toast.show { opacity: 1; visibility: visible; translate: -50% 0; }
+
+  .guide { position: fixed; right: 16px; bottom: 14px; z-index: 120; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; pointer-events: none; }
+  .guide > * { pointer-events: auto; }
+  .bubble { position: relative; max-width: 210px; background: var(--text); color: var(--forest); border-radius: 14px; padding: .55rem 1.9rem .55rem .85rem; font-size: .76rem; font-weight: 600; box-shadow: var(--shadow); }
+  .bubble::after { content: ''; position: absolute; right: 28px; bottom: -5px; width: 10px; height: 10px; background: var(--text); rotate: 45deg; }
+  .bubble button { position: absolute; top: 2px; right: 4px; width: 24px; height: 24px; border: 0; background: none; color: var(--forest); font-size: 1rem; cursor: pointer; }
+  .guide.min .bubble { display: none; }
+  .bunny { width: 66px; height: 74px; border: 0; background: none; cursor: pointer; animation: float 3.6s ease-in-out infinite; }
+  .bunny svg { width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--text); color: var(--text); stroke-width: 1.6; stroke-linecap: round; }
+  .bunny .body { fill: var(--forest); }
+  .bunny .dot { fill: var(--text); stroke: none; }
+  .eyes { transform-box: fill-box; transform-origin: center; animation: blink 4.5s infinite; }
+  @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+  @keyframes float { 50% { transform: translateY(-6px); } }
+  footer { padding-bottom: 6rem; }
+  .sig { font: 800 1.2rem 'Playfair Display', serif; margin-top: .4rem; }
+
+  .halo { position: fixed; left: 0; top: 0; width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 1px solid var(--text); border-radius: 50%; pointer-events: none; z-index: 300; opacity: 0; transition: width .2s, height .2s, margin .2s, background .2s, opacity .2s; }
+  .halo.on { opacity: .8; }
+  .halo.big { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: rgba(226, 201, 168, .1); }
+  :focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+  @media (max-width: 1000px) { .nav-links { gap: 1.1rem; } .hero-lineart { opacity: .3; min-width: 0; width: 75%; } }
+  @media (max-width: 700px) {
+    nav { padding: 0 1rem; }
+    section { padding: 4.5rem 1rem 4rem; }
+    #hero { padding: 100px 1rem 4rem; }
+    .exp-card { padding: 1.4rem 1.1rem; }
+    .sprig { width: 74px; height: 74px; }
+    .bunny { width: 48px; height: 54px; }
+    .guide { right: 8px; bottom: 8px; }
+    .hero-stats { gap: .8rem; }
+    .hint { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+  /* ===== BANNER THEME: charcoal, forest, beige ===== */
+  .ribbon { position: absolute; left: 0; top: 68px; bottom: 0; width: 36%; pointer-events: none; }
+  .ribbon svg { width: 100%; height: 100%; display: block; fill: var(--forest); }
+  .edge { position: absolute; right: 0; top: 0; bottom: 0; width: 3.5%; background: var(--forest); }
+  .hero-lineart { left: 14%; right: auto; width: 26%; min-width: 0; bottom: -2%; opacity: .85; }
+  .hero-grid { max-width: none; padding-left: 40%; padding-right: 4%; }
+  h1 .hi { display: block; font-size: .38em; margin-bottom: .3rem; }
+  h1 .name-accent { font-family: 'Lobster Two', 'Playfair Display', cursive; font-style: italic; font-weight: 700; text-transform: uppercase; white-space: nowrap; font-size: clamp(2.2rem, 5.4vw, 4.8rem); }
+  #about, #experience, #projects, #achievements, #contact { border-top: 6px solid var(--forest); }
+  .section-label { color: var(--accent3); }
+  @media (max-width: 1000px) {
+    .ribbon { width: 100%; opacity: .22; }
+    .edge { width: 8px; }
+    .hero-grid { padding: 0; }
+    .hero-lineart { left: auto; right: 0; width: 55%; opacity: .25; }
+    h1 .name-accent { font-size: clamp(2rem, 10vw, 4rem); }
+  }
+
+  .bunny { width: 80px; height: 90px; }
+  .bunny svg { stroke: none; }
+  .bunny .petal-shape { fill: #fbf3e4; stroke: #d3b690; stroke-width: 1.2; }
+  .bunny .face { fill: #f2cd6b; }
+  .bunny .ink { fill: #222; }
+  .bunny .mouth { fill: none; stroke: #222; stroke-width: 2.4; }
+  .bunny .blush { fill: #e8927c; opacity: .75; }
+  .bunny .stem { fill: none; stroke: #6fa287; stroke-width: 2.4; }
+  .bunny .head { transform-box: fill-box; transform-origin: center; animation: sway 4s ease-in-out infinite alternate; }
+  .achieve-list .exp-card { background: var(--card); }
+  @media (max-width: 1200px) { .nav-links { gap: .9rem; } }
+  @media (max-width: 900px) and (min-width: 701px) { nav { padding: 0 1rem; } .nav-links { gap: .6rem; } .nav-links a { font-size: .62rem; letter-spacing: 0; } }
+  @media (max-width: 700px) { .bunny { width: 56px; height: 63px; } }
+
+  .hero-bio { line-height: 1.8; font-size: 1rem; }
+  .bunny .coat { fill: #151515; stroke: #e2c9a8; stroke-width: 1.8; }
+  .bunny .tummy { fill: #fbf1de; }
+  .bunny .ink { fill: #151515; }
+  .bunny .shine { fill: #fff; }
+  .bunny .beak, .bunny .foot { fill: #eda94f; }
+  .bunny .blush { fill: #e8927c; opacity: .75; }
+  .bunny .scarf { fill: #2f7a5c; }
+  .bunny .wave { transform-box: fill-box; transform-origin: 0 10%; animation: wave 3s ease-in-out infinite; }
+  @keyframes wave { 0%, 60%, 100% { transform: rotate(0); } 70%, 90% { transform: rotate(-28deg); } 80% { transform: rotate(-8deg); } }
+  .bunny.hop svg { animation: hop .45s ease; }
+  @keyframes hop { 40% { transform: translateY(-14px) rotate(-6deg); } }
+
+  .hero-bio { font-size: 1rem; }
+  .hero-bio p + p { margin-top: .35rem; }
 </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="spark" viewBox="-10 -10 20 20"><path fill="currentColor" d="M0-10C1-3 3-1 10 0 3 1 1 3 0 10-1 3-3 1-10 0-3-1-1-3 0-10Z"/></symbol>
+</defs></svg>
   <div class="scroll-progress" id="scrollProgress"></div>
   <nav>
     <a href="#hero" class="nav-logo">EE<span> : )</span></a>
@@ -916,53 +1070,35 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#certifications">Certs</a></li>
+      <li><a href="#achievements">Extracurricular</a></li>
       <li><a href="#github">GitHub</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
   <section id="hero">
-    <div class="hero-lineart" aria-hidden="true">
-      <svg viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg" fill="none">
-        <!-- large outlined circle -->
-        <circle cx="330" cy="260" r="220" stroke="var(--line)" stroke-width="1.5" opacity="0.9"/>
-        <!-- smaller offset circle -->
-        <circle cx="220" cy="170" r="110" stroke="var(--line)" stroke-width="1.5" opacity="0.8"/>
-        <!-- thin connecting ring -->
-        <circle cx="330" cy="260" r="150" stroke="var(--line)" stroke-width="1" opacity="0.5"/>
-        <!-- diagonal accent line -->
-        <line x1="60" y1="470" x2="480" y2="60" stroke="var(--line)" stroke-width="1" opacity="0.6"/>
-        <!-- dot grid -->
-        <g fill="var(--line)" opacity="0.7">
-          <circle cx="410" cy="110" r="2.5"/>
-          <circle cx="440" cy="140" r="2.5"/>
-          <circle cx="470" cy="170" r="2.5"/>
-          <circle cx="440" cy="200" r="2.5"/>
-          <circle cx="410" cy="170" r="2.5"/>
-          <circle cx="380" cy="140" r="2.5"/>
-        </g>
-        <!-- small solid dot accent -->
-        <circle cx="330" cy="260" r="5" fill="var(--line)"/>
-      </svg>
-    </div>
+    <div class="ribbon" aria-hidden="true"><svg viewBox="0 0 322 255" preserveAspectRatio="none"><path d="M3 0H36V210L104 154 125 172 25 255H3Z"/><path d="M59 0H104V97L294 255H225L59 118Z"/><path d="M183 0H256L174 66 192 81 290 0H322V31L227 110 322 188V248L127 86V47Z"/></svg></div>
+    <div class="edge" aria-hidden="true"></div>
     <div class="hero-grid">
       <div class="hero-content fade-in">
         <div class="hero-header-row">
           <div class="hero-titles">
             <div class="hero-label">Open for related opportunities</div>
-            <h1>Hi, I'm <span class="name-accent">Eesha</span></h1>
+            <h1><span class="hi">Hi, I'm</span> <span class="name-accent">Eesha Emaan</span></h1>
             <div class="hero-title-line italic">Data Scientist</div>
           </div>
           <div class="hero-side-image">
-            <img src="Eesha_picture.png" alt="Eesha Emaan" class="hero-avatar" onerror="this.src='https://placehold.co/120x120?text=EE'">
+            <img src="Eesha_picture.png" alt="Eesha Emaan" class="hero-avatar" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22%3E%3Ctext x=%2260%22 y=%2272%22 font-family=%22Georgia%22 font-size=%2236%22 fill=%22%23e2c9a8%22 text-anchor=%22middle%22%3EEE%3C/text%3E%3C/svg%3E'">
           </div>
         </div>
-        <p class="hero-bio">
-          <strong>Data Science undergraduate</strong> with hands-on experience in data cleaning, exploratory data analysis (EDA), and feature engineering with a problem-solving mindset. Proficient in writing complex SQL queries and working with relational databases to support data-driven decision-making. Skilled in data engineering workflows including ETL pipelines, connecting backend databases with frontend applications, and building interactive dashboards for clear data visualization. Built end-to-end ML pipelines from preprocessing to serialization.
-        </p>
+        <div class="hero-bio">
+          <p>Final year <strong>Data Science student</strong> who loves the full data journey.</p>
+          <p>Messy data → <strong>ETL pipelines</strong> → <strong>ML models</strong> → dashboards that actually make sense.</p>
+          <p>Turning raw data into decisions that matter : )</p>
+        </div>
         <div class="hero-cta">
           <a href="#contact" class="btn-primary">Get in touch</a>
           <a href="CV.pdf" class="btn-outline" id="downloadCV" download>Download CV</a>
@@ -977,22 +1113,25 @@
   </section>
 
   <section id="about">
+    
     <div class="section-inner">
       <div class="about-grid">
         <div class="fade-in">
           <div class="section-label">About me</div>
           <h2>Data → decisions</h2>
-          <div class="about-text">
-            <p>I'm a Data Science student at FAST-NUCES Islamabad (class of 2027). I enjoy the whole data journey: cleaning messy datasets, building ML models, and creating dashboards that actually make sense.</p>
-            <p>I've worked on regression pipelines, data warehouses, and full-stack database apps. I like solving real problems with code, whether it's predicting housing prices, uncovering customer behavior patterns, or building robust backend database architectures, I love translating complex data into actionable insights.</p>
-          </div>
+          <ul class="about-text">
+            <li>BS Data Science, FAST-NUCES Islamabad · class of 2027</li>
+            <li>Built regression pipelines, data warehouses, full-stack database apps</li>
+            <li>Predicting house prices, decoding customer behavior, designing backends</li>
+            <li>Goal: turn messy data into clear, actionable insight</li>
+          </ul>
         </div>
         <div class="about-cards fade-in">
-          <div class="about-card"><div class="about-card-icon">🎓</div><div><h4>Education</h4><p>BS Data Science, FAST-NUCES · 2023–2027</p></div></div>
-          <div class="about-card"><div class="about-card-icon">🧠</div><div><h4>ML pipelines</h4><p>preprocessing → training → serialization (joblib)</p></div></div>
-          <div class="about-card"><div class="about-card-icon">🗃️</div><div><h4>Data engineering</h4><p>ETL, star schema, complex SQL</p></div></div>
-          <div class="about-card"><div class="about-card-icon">📊</div><div><h4>Visualization</h4><p>Tableau dashboards, geospatial insights</p></div></div>
-          <div class="about-card"><div class="about-card-icon">💻</div><div><h4>Full-stack data apps</h4><p>C# + MySQL, Windows Forms frontend</p></div></div>
+          <div class="about-card"><div class="about-card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-4 10 4-10 4z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></div><div><h4>Education</h4><p>BS Data Science, FAST-NUCES · 2023–2027</p></div></div>
+          <div class="about-card"><div class="about-card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 11l9-4M7.5 13l9 4"/></svg></div><div><h4>ML pipelines</h4><p>preprocessing → training → serialization (joblib)</p></div></div>
+          <div class="about-card"><div class="about-card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="3"/><path d="M5 5.5v13c0 4 14 4 14 0v-13M5 12c0 4 14 4 14 0"/></svg></div><div><h4>Data engineering</h4><p>ETL, star schema, complex SQL</p></div></div>
+          <div class="about-card"><div class="about-card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M6 21v-7M12 21V5M18 21v-11"/></svg></div><div><h4>Visualization</h4><p>Tableau dashboards, geospatial insights</p></div></div>
+          <div class="about-card"><div class="about-card-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><div><h4>Full-stack data apps</h4><p>C# + MySQL, Windows Forms frontend</p></div></div>
         </div>
       </div>
     </div>
@@ -1000,83 +1139,42 @@
 
   <!-- ===== EXPERIENCE SECTION ===== -->
   <section id="experience">
+    
     <div class="section-inner">
       <div class="fade-in">
         <div class="section-label">Work</div>
-        <h2>Internships</h2>
-        <p class="section-desc">Hands-on industry experience in data quality, analytics, and engineering.</p>
+        <h2>Experience</h2>
+        <p class="section-desc">Data quality, analytics, and engineering.</p>
       </div>
       <div class="experience-grid fade-in">
 
-        <!-- Internship 1: DormData -->
-        <div class="exp-card">
+        <article class="exp-card tilt">
           <div class="exp-header">
-            <div>
-              <div class="exp-company">DormData <span>—</span> <span class="exp-role">Data Quality & Management Intern</span></div>
-            </div>
-            <div class="exp-date">Jun 2026 – Present · Remote</div>
+            <h3 class="exp-company">DormData <span>—</span> <span class="exp-role">Data Quality &amp; Management Intern</span></h3>
+            <div class="exp-date">Jun 2026 – Aug 2026 · 3 mos | Internship · Islamabad, Pakistan (Remote)</div>
           </div>
-          <div class="exp-desc">
-            Ensuring data integrity and reliability of an educational platform by auditing backend data, validating coding problems, and maintaining quality dashboards.
-          </div>
-          <ul class="exp-highlights">
-            <li>Audited and validated <strong>1,800+</strong> coding problem skeletons across Python, C++, and Java for I/O correctness and cross-language parity.</li>
-            <li>Triaged and tracked <strong>200+</strong> defects to resolution using Jira; logged discrepancies and verified fixes.</li>
-            <li>Executed <strong>1,000+</strong> dry runs to stress-test judge reliability and authored edge-case inputs.</li>
-            <li>Audited <strong>43+</strong> learning roadmaps for prerequisite logic, difficulty sequencing, and broken links.</li>
-            <li>Maintained real-time validation dashboard in Google Sheets and contributed to the final QA playbook.</li>
-          </ul>
-          <div class="exp-tags">
-            <span class="exp-tag">Data Quality</span>
-            <span class="exp-tag">Jira</span>
-            <span class="exp-tag">Python</span>
-            <span class="exp-tag">C++</span>
-            <span class="exp-tag">Java</span>
-            <span class="exp-tag">Google Sheets</span>
-            <span class="exp-tag">QA</span>
-            <span class="exp-tag">Defect Tracking</span>
-          </div>
-        </div>
-
-        <!-- Internship 2: STech.ai -->
-        <div class="exp-card">
+          <ul class="exp-highlights"><li>Audited <strong>1,800+</strong> coding problems (Python, C++, Java) for I/O accuracy and cross-language parity.</li><li>Triaged <strong>200+</strong> Jira defects and executed <strong>1,000+</strong> dry runs with edge-case test inputs.</li><li>Validated <strong>43+</strong> learning roadmaps and maintained a live Google Sheets QA dashboard &amp; playbook.</li></ul>
+          <div class="exp-tags"><span class="exp-tag">Data Quality</span><span class="exp-tag">Jira</span><span class="exp-tag">Python</span><span class="exp-tag">C++</span><span class="exp-tag">Java</span><span class="exp-tag">Google Sheets</span><span class="exp-tag">QA</span></div>
+        </article>
+        <article class="exp-card tilt">
           <div class="exp-header">
-            <div>
-              <div class="exp-company">STech.ai <span>—</span> <span class="exp-role">Data Analytics & Engineering Intern</span></div>
-            </div>
-            <div class="exp-date">Jun 2026 – Present · Hybrid</div>
+            <h3 class="exp-company">STech.ai <span>—</span> <span class="exp-role">Data Analytics &amp; Engineering Intern</span></h3>
+            <div class="exp-date">Jun 2026 – Aug 2026 · 3 mos | Internship · Islamabad, Pakistan (Hybrid)</div>
           </div>
-          <div class="exp-desc">
-            Building ETL pipelines, developing BI dashboards, and optimizing database performance to support enterprise data-driven decision-making.
-          </div>
-          <ul class="exp-highlights">
-            <li>Designed and maintained ETL processes using <strong>SQL Server Management Studio (SSMS)</strong> and Excel to integrate data into a central data warehouse.</li>
-            <li>Performed data cleansing, validation, and profiling on raw datasets; developed interactive dashboards using <strong>Microsoft Power BI</strong>.</li>
-            <li>Wrote and optimized complex SQL queries using <strong>window functions</strong> and <strong>stored procedures</strong>; assisted in query tuning through indexing and execution plan analysis.</li>
-            <li>Translated complex data into clear visualizations to support strategic business planning.</li>
-          </ul>
-          <div class="exp-tags">
-            <span class="exp-tag">ETL</span>
-            <span class="exp-tag">SQL Server</span>
-            <span class="exp-tag">Excel</span>
-            <span class="exp-tag">Power BI</span>
-            <span class="exp-tag">Data Warehousing</span>
-            <span class="exp-tag">Stored Procedures</span>
-            <span class="exp-tag">Query Optimization</span>
-            <span class="exp-tag">Data Visualization</span>
-          </div>
-        </div>
-
+          <ul class="exp-highlights"><li>Built and maintained ETL pipelines in <strong>SQL Server (SSMS)</strong> and Excel feeding a central data warehouse.</li><li>Cleaned and profiled raw datasets; built interactive <strong>Power BI</strong> dashboards for business stakeholders.</li><li>Optimized complex SQL queries using <strong>window functions</strong>, <strong>stored procedures</strong>, and indexing/execution plans.</li></ul>
+          <div class="exp-tags"><span class="exp-tag">ETL</span><span class="exp-tag">SQL Server</span><span class="exp-tag">Power BI</span><span class="exp-tag">Data Warehousing</span><span class="exp-tag">Stored Procedures</span><span class="exp-tag">Query Optimization</span></div>
+        </article>
       </div>
     </div>
   </section>
 
   <section id="skills">
+    
     <div class="section-inner">
       <div class="fade-in">
         <div class="section-label">Toolkit</div>
         <h2>What I work with</h2>
-        <p class="section-desc">Languages, libraries, and tools across projects, coursework, and internships.</p>
+        <p class="section-desc">From projects, coursework, and internships.</p>
       </div>
       <div class="skills-grid fade-in">
         <div class="skill-category">
@@ -1084,6 +1182,7 @@
           <div class="tags">
             <span class="tag">Python</span>
             <span class="tag">SQL</span>
+            <span class="tag">Excel</span>
             <span class="tag">Pandas</span>
             <span class="tag">NumPy</span>
             <span class="tag">Scikit-learn</span>
@@ -1100,7 +1199,6 @@
           <div class="tags">
             <span class="tag">MySQL</span>
             <span class="tag">SQL Server (SSMS)</span>
-            <span class="tag">Excel</span>
             <span class="tag">SQL (Joins, Views)</span>
             <span class="tag">Stored Procedures</span>
             <span class="tag">Triggers</span>
@@ -1122,6 +1220,7 @@
             <span class="tag">Power BI</span>
             <span class="tag">Matplotlib</span>
             <span class="tag">Seaborn</span>
+            <span class="tag">Data Visualization</span>
             <span class="tag">Jupyter</span>
             <span class="tag">Git</span>
             <span class="tag">VS Code</span>
@@ -1157,74 +1256,81 @@
   </section>
 
   <section id="projects">
+    
     <div class="section-inner">
       <div class="fade-in">
         <div class="section-label">Projects</div>
         <h2>Things I've built</h2>
-        <p class="section-desc">End-to-end work: ML, data engineering, full-stack apps.</p>
+        <p class="section-desc">ML, data engineering, full-stack apps.</p>
       </div>
-      <div class="projects-grid">
-        <div class="project-card fade-in">
+      <div class="filters fade-in" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="ml" aria-pressed="false">ML &amp; Data Science</button>
+        <button type="button" data-filter="de" aria-pressed="false">Data Engineering</button>
+        <button type="button" data-filter="app" aria-pressed="false">Full-Stack Apps</button>
+      </div>
+      <div class="projects-grid" aria-live="polite">
+        <div class="project-card tilt fade-in" data-cat="ml">
           <div class="project-number">01</div>
           <h3>House Price Prediction Pipeline</h3>
-          <p>Executed complete end-to-end ML workflow: data cleaning, outlier handling, EDA, and feature engineering on 81-feature housing dataset. Trained and tuned multiple models including Random Forest and XGBoost with robust evaluation metrics. Serialized pipeline using joblib for reproducibility, production-ready predictive system.</p>
-          <a href="https://github.com/eeshaemaan/house-price-prediction-ml-pipeline.git" target="_blank" class="project-github-link">
-            <div class="project-github-icon">🔳</div>
+          <ul class="project-points"><li>81-feature housing data: cleaning, outliers, EDA, features</li><li>Tuned multiple models incl. Random Forest &amp; XGBoost</li><li>Serialized with joblib: reproducible, production-ready</li></ul>
+          <a href="https://github.com/eeshaemaan/house-price-prediction-ml-pipeline.git" target="_blank" rel="noopener" class="project-github-link">
+            <div class="project-github-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div>
             <div><p style="font-size:0.7rem; color:var(--box-heading); margin:0;">GitHub</p><p style="font-size:0.8rem; font-weight:500; margin:0;">View on GitHub →</p></div>
           </a>
           <div><span class="tech-badge">Python</span><span class="tech-badge">Pandas</span><span class="tech-badge">Scikit-learn</span><span class="tech-badge">XGBoost</span><span class="tech-badge">joblib</span></div>
         </div>
 
-        <div class="project-card fade-in">
+        <div class="project-card tilt fade-in" data-cat="de">
           <div class="project-number">02</div>
           <h3>Retail Data Warehouse & ETL Pipeline (Walmart Simulation)</h3>
-          <p>Architected ETL pipeline integrating transactional data into star schema with fact and dimension tables. Wrote complex analytical SQL queries including aggregations and window functions for BI reporting and data validation.</p>
-          <a href="https://github.com/eeshaemaan/Walmart-Near-Real-Time-Data-Warehouse.git" target="_blank" class="project-github-link">
-            <div class="project-github-icon">🔳</div>
+          <ul class="project-points"><li>ETL into a star schema (fact + dimension tables)</li><li>Analytical SQL: aggregations &amp; window functions for BI and validation</li></ul>
+          <a href="https://github.com/eeshaemaan/Walmart-Near-Real-Time-Data-Warehouse.git" target="_blank" rel="noopener" class="project-github-link">
+            <div class="project-github-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div>
             <div><p style="font-size:0.7rem; color:var(--box-heading); margin:0;">GitHub</p><p style="font-size:0.8rem; font-weight:500; margin:0;">View on GitHub →</p></div>
           </a>
           <div><span class="tech-badge">Python</span><span class="tech-badge">MySQL</span><span class="tech-badge">SQL</span><span class="tech-badge">Pandas</span><span class="tech-badge">ETL</span></div>
         </div>
 
-        <div class="project-card fade-in">
+        <div class="project-card tilt fade-in" data-cat="ml">
           <div class="project-number">03</div>
           <h3>Customer Behavior Analysis & Predictive Modeling</h3>
-          <p>Performed deep EDA and feature engineering on retail electronics dataset to uncover purchasing patterns. Built regression, decision tree, and clustering models translating data into actionable business strategies.</p>
-          <a href="https://github.com/eeshaemaan/imtiaz-mall-customer-analytics.git" target="_blank" class="project-github-link">
-            <div class="project-github-icon">🔳</div>
+          <ul class="project-points"><li>Deep EDA + feature engineering on retail electronics data</li><li>Regression, decision tree &amp; clustering models → business strategy</li></ul>
+          <a href="https://github.com/eeshaemaan/imtiaz-mall-customer-analytics.git" target="_blank" rel="noopener" class="project-github-link">
+            <div class="project-github-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div>
             <div><p style="font-size:0.7rem; color:var(--box-heading); margin:0;">GitHub</p><p style="font-size:0.8rem; font-weight:500; margin:0;">View on GitHub →</p></div>
           </a>
           <div><span class="tech-badge">Python</span><span class="tech-badge">Pandas</span><span class="tech-badge">Scikit-learn</span></div>
         </div>
 
-        <div class="project-card fade-in">
+        <div class="project-card tilt fade-in" data-cat="ml">
           <div class="project-number">04</div>
           <h3>Global Disaster Resilience – Tableau Dashboard</h3>
-          <p>Integrated EM-DAT, World Bank, and UNDP datasets into unified country-year panel for cross-domain analysis. Engineered resilience metrics; designed interactive Tableau dashboards with geospatial and trend analysis.</p>
-          <a href="https://github.com/eeshaemaan/disaster-resilience-analysis.git" target="_blank" class="project-github-link">
-            <div class="project-github-icon">🔳</div>
+          <ul class="project-points"><li>Unified EM-DAT, World Bank &amp; UNDP into a country-year panel</li><li>Resilience metrics + interactive geospatial &amp; trend dashboards</li></ul>
+          <a href="https://github.com/eeshaemaan/disaster-resilience-analysis.git" target="_blank" rel="noopener" class="project-github-link">
+            <div class="project-github-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div>
             <div><p style="font-size:0.7rem; color:var(--box-heading); margin:0;">GitHub</p><p style="font-size:0.8rem; font-weight:500; margin:0;">View on GitHub →</p></div>
           </a>
           <div><span class="tech-badge">Python</span><span class="tech-badge">Pandas</span><span class="tech-badge">Tableau</span></div>
         </div>
 
-        <div class="project-card fade-in">
+        <div class="project-card tilt fade-in" data-cat="app">
           <div class="project-number">05</div>
           <h3>Event Management System</h3>
-          <p>Designed normalized schema with views, stored procedures, and triggers for business logic enforcement. Built Windows Forms frontend connected to MySQL backend; handled data via SQL queries with input validation. Full CRUD operations with complete data integrity.</p>
-          <a href="https://github.com/eeshaemaan/Database-Driven-NASCON-Event-Management-System.git" target="_blank" class="project-github-link">
-            <div class="project-github-icon">🔳</div>
+          <ul class="project-points"><li>Normalized MySQL schema: views, stored procedures, triggers</li><li>Windows Forms frontend with input validation</li><li>Full CRUD with data integrity</li></ul>
+          <a href="https://github.com/eeshaemaan/Database-Driven-NASCON-Event-Management-System.git" target="_blank" rel="noopener" class="project-github-link">
+            <div class="project-github-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div>
             <div><p style="font-size:0.7rem; color:var(--box-heading); margin:0;">GitHub</p><p style="font-size:0.8rem; font-weight:500; margin:0;">View on GitHub →</p></div>
           </a>
           <div><span class="tech-badge">MySQL</span><span class="tech-badge">SQL</span><span class="tech-badge">C#</span><span class="tech-badge">Windows Forms</span><span class="tech-badge">CRUD</span></div>
         </div>
 
-        <div class="project-card fade-in">
+        <div class="project-card tilt fade-in" data-cat="app">
           <div class="project-number">06</div>
           <h3>E-Commerce Desktop App</h3>
-          <p>Complete desktop system with authentication, product browsing, search functionality, cart, and checkout logic. Integrated MySQL backend with input validation; SQL-based CRUD operations powering dynamic frontend.</p>
-          <a href="https://github.com/eeshaemaan/Database-Driven-Aesthetic-Ecommerce-System-TinyTreasure.git" target="_blank" class="project-github-link">
-            <div class="project-github-icon">🔳</div>
+          <ul class="project-points"><li>Auth, browsing, search, cart &amp; checkout</li><li>MySQL backend, validated SQL CRUD powering a dynamic UI</li></ul>
+          <a href="https://github.com/eeshaemaan/Database-Driven-Aesthetic-Ecommerce-System-TinyTreasure.git" target="_blank" rel="noopener" class="project-github-link">
+            <div class="project-github-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div>
             <div><p style="font-size:0.7rem; color:var(--box-heading); margin:0;">GitHub</p><p style="font-size:0.8rem; font-weight:500; margin:0;">View on GitHub →</p></div>
           </a>
           <div><span class="tech-badge">C#</span><span class="tech-badge">MySQL</span><span class="tech-badge">SQL</span><span class="tech-badge">Windows Forms</span><span class="tech-badge">CRUD</span></div>
@@ -1234,34 +1340,47 @@
   </section>
 
   <section id="certifications">
+    
     <div class="section-inner">
       <div class="fade-in">
         <div class="section-label">Credentials</div>
         <h2>Certifications</h2>
-        <p class="section-desc">Courses that deepened my data skills — click to verify.</p>
+        <p class="section-desc">Click any card to verify.</p>
       </div>
       <div class="cert-grid fade-in">
-        <a href="https://www.coursera.org/account/accomplishments/specialization/2QUC4312S1GK" target="_blank" class="cert-card"><div class="cert-icon">📘</div><div><span style="font-size:0.7rem;color:var(--text-dim)">IBM</span><h4>Data Science Professional Certificate</h4><p>Click to verify →</p></div></a>
-        <a href="https://www.coursera.org/account/accomplishments/verify/Q29QHEUFXJAB" target="_blank" class="cert-card"><div class="cert-icon">🤖</div><div><span style="font-size:0.7rem;color:var(--text-dim)">DeepLearning.AI</span><h4>Supervised Machine Learning</h4><p>Click to verify →</p></div></a>
-        <a href="https://www.credly.com/badges/4a83131c-2d61-4d22-9005-d23940660c03/linked_in_profile" target="_blank" class="cert-card"><div class="cert-icon">📄</div><div><span style="font-size:0.7rem;color:var(--text-dim)">Microsoft</span><h4>Office Specialist: Word Associate</h4><p>Click to verify →</p></div></a>
-        <a href="https://www.credly.com/badges/2c144fd9-7d9d-4e03-a207-b92e9eb30d30/linked_in_profile" target="_blank" class="cert-card"><div class="cert-icon">📊</div><div><span style="font-size:0.7rem;color:var(--text-dim)">Microsoft</span><h4>Office Specialist: PowerPoint Associate</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.coursera.org/account/accomplishments/specialization/2QUC4312S1GK" target="_blank" rel="noopener" class="cert-card tilt"><div class="cert-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zM12 6v14"/></svg></div><div><span style="font-size:0.7rem;color:var(--text-dim)">IBM</span><h4>Data Science Professional Certificate</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.coursera.org/account/accomplishments/verify/Q29QHEUFXJAB" target="_blank" rel="noopener" class="cert-card tilt"><div class="cert-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9z"/></svg></div><div><span style="font-size:0.7rem;color:var(--text-dim)">DeepLearning.AI</span><h4>Supervised Machine Learning</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.credly.com/badges/4a83131c-2d61-4d22-9005-d23940660c03/linked_in_profile" target="_blank" rel="noopener" class="cert-card tilt"><div class="cert-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></svg></div><div><span style="font-size:0.7rem;color:var(--text-dim)">Microsoft</span><h4>Office Specialist: Word Associate</h4><p>Click to verify →</p></div></a>
+        <a href="https://www.credly.com/badges/2c144fd9-7d9d-4e03-a207-b92e9eb30d30/linked_in_profile" target="_blank" rel="noopener" class="cert-card tilt"><div class="cert-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M5 4v11h14V4M12 15v3M8 21l4-3 4 3"/></svg></div><div><span style="font-size:0.7rem;color:var(--text-dim)">Microsoft</span><h4>Office Specialist: PowerPoint Associate</h4><p>Click to verify →</p></div></a>
       </div>
     </div>
   </section>
 
   <section id="achievements">
+    
     <div class="section-inner">
       <div class="fade-in">
-        <div class="section-label">Recognition</div>
-        <h2>Achievements</h2>
+        <div class="section-label">Beyond class</div>
+        <h2>Extracurricular</h2>
       </div>
       <div class="achieve-list fade-in">
-        <div class="achieve-item"><div class="achieve-icon">🏆</div><div><p><strong>NaSCon 2025 Data Visualization Competition</strong> — Worked on a real-world dataset, applied EDA and full data cleaning, derived business insights, and presented actionable charts to solve a real business problem.</p></div></div>
+        <article class="exp-card tilt">
+          <div class="exp-header">
+            <h3 class="exp-company">NaSCon <span>—</span> <span class="exp-role">Officer</span></h3>
+            <div class="exp-date">Aug 2026 – Oct 2026 · 3 mos | Seasonal · Islamabad, Pakistan (On-site)</div>
+          </div>
+          <ul class="exp-highlights"><li>Managed event operations, cross-team coordination, and participant workflows for NaSCon 2026.</li><li>Supported technical event execution and data/logistics tracking for smooth on-site delivery.</li></ul>
+          <div class="exp-tags"><span class="exp-tag">Event Operations</span><span class="exp-tag">Team Leadership</span><span class="exp-tag">Coordination</span><span class="exp-tag">Logistics</span></div>
+          <!-- TODO: replace href="#" with your NaSCon certificate link -->
+          <a href="#" class="cert-badge" id="nasconCert">View Certificate ✿</a>
+        </article>
+        <div class="achieve-item"><div class="achieve-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 21h8M9 18h6"/></svg></div><div><p><strong>NaSCon 2025 Data Visualization Competition</strong></p><ul class="project-points"><li>Cleaned and explored a real-world dataset</li><li>Presented actionable charts and insights for a real business problem</li></ul></div></div>
       </div>
     </div>
   </section>
 
   <section id="github">
+    
     <div class="section-inner">
       <div class="fade-in">
         <div class="section-label">Open source</div>
@@ -1269,61 +1388,198 @@
       </div>
       <div class="github-section fade-in">
         <h3 style="font-size:1.3rem;">@eeshaemaan</h3>
-        <p>Explore my repos, contributions, and side projects.</p>
-        <img class="github-img" src="https://github-readme-stats.vercel.app/api?username=eeshaemaan&show_icons=true&theme=default&hide_border=true&bg_color=6f7548&title_color=f6ecd9&icon_color=f6ecd9&text_color=f6ecd9" alt="GitHub Stats" onerror="this.style.display='none'" />
+        <p>Repos, contributions, side projects.</p>
+        <img class="github-img" src="https://github-readme-stats.vercel.app/api?username=eeshaemaan&show_icons=true&theme=default&hide_border=true&bg_color=222222&title_color=e2c9a8&icon_color=e2c9a8&text_color=e2c9a8" alt="GitHub Stats" onerror="this.style.display='none'" />
         <br><br>
-        <a href="https://github.com/eeshaemaan" target="_blank" class="btn-primary" style="display:inline-flex;">View GitHub Profile</a>
+        <a href="https://github.com/eeshaemaan" target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex;">View GitHub Profile</a>
       </div>
     </div>
   </section>
 
   <section id="contact">
+    
     <div class="section-inner">
       <div class="fade-in">
         <div class="section-label">Let's connect</div>
         <h2>Reach out</h2>
-        <p class="section-desc">I'm open to internships, collaboration, or just a chat about data.</p>
+        <p class="section-desc">Internships, collaborations, or data chats.</p>
       </div>
       <div class="contact-simple fade-in">
-        <a href="mailto:emaaneesha@gmail.com" class="contact-link"><div class="contact-link-icon">✉️</div> emaaneesha@gmail.com</a>
-        <a href="https://linkedin.com/in/eesha-emaan" target="_blank" class="contact-link"><div class="contact-link-icon">🔗</div> linkedin.com/in/eesha-emaan</a>
-        <a href="https://github.com/eeshaemaan" target="_blank" class="contact-link"><div class="contact-link-icon">🔷</div> github.com/eeshaemaan</a>
+        <button type="button" class="contact-link" id="copyEmail" data-email="emaaneesha@gmail.com"><span class="contact-link-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span> emaaneesha@gmail.com <span class="hint">click to copy</span></button>
+        <a href="https://linkedin.com/in/eesha-emaan" target="_blank" rel="noopener" class="contact-link"><div class="contact-link-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1"/></svg></div> linkedin.com/in/eesha-emaan</a>
+        <a href="https://github.com/eeshaemaan" target="_blank" rel="noopener" class="contact-link"><div class="contact-link-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="7" r="2.5"/><path d="M6 7.500v9M18 9.5c0 5-7 4-11 8"/></svg></div> github.com/eeshaemaan</a>
       </div>
     </div>
   </section>
 
-  <footer><p>— Eesha Emaan —</p></footer>
+  <footer><p>— Eesha Emaan —</p><p class="sig">EE : )</p></footer>
+
+  
+  <div class="guide" id="guide">
+    <div class="bubble" id="bubble"><span id="bubbleText" aria-live="polite">Hi, I'm Pip! Tap me for quick facts about Eesha.</span><button type="button" id="guideMin" aria-label="Minimize guide">×</button></div>
+    <button type="button" class="bunny" id="bunny" aria-label="Pip the penguin: show the next tip" aria-expanded="true">
+      <svg viewBox="0 0 90 100" aria-hidden="true">
+        <ellipse class="foot" cx="33" cy="92" rx="11" ry="5"/><ellipse class="foot" cx="57" cy="92" rx="11" ry="5"/>
+        <path class="coat flap" d="M19 50C6 57 4 72 9 76c6 1 12-7 15-16z"/>
+        <path class="coat wave" d="M71 50c13 7 15 22 10 26-6 1-12-7-15-16z"/>
+        <path class="coat" d="M45 8C24 8 14 28 14 56c0 24 12 36 31 36s31-12 31-36C76 28 66 8 45 8z"/>
+        <path class="tummy" d="M45 34c-5-11-24-10-24 8-2 8-1 14-1 20 0 17 10 27 25 27s25-10 25-27c0-6 1-12-1-20 0-18-19-19-24-8z"/>
+        <g class="eyes"><circle class="ink" cx="34" cy="45" r="4.2"/><circle class="ink" cx="56" cy="45" r="4.2"/><circle class="shine" cx="35.5" cy="43.5" r="1.4"/><circle class="shine" cx="57.5" cy="43.5" r="1.4"/></g>
+        <path class="beak" d="M39 51q6-4 12 0-2 7-6 7t-6-7z"/>
+        <ellipse class="blush" cx="27" cy="54" rx="4.5" ry="3"/><ellipse class="blush" cx="63" cy="54" rx="4.5" ry="3"/>
+        <path class="scarf" d="M20 64q25 12 50 0l2 8q-27 13-54 0zM58 72l9-2 3 17-9 2z"/>
+      </svg>
+    </button>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="halo" id="halo" aria-hidden="true"></div>
 
   <script>
-    const hamburger = document.getElementById('hamburger');
-    const navLinksEl = document.getElementById('navLinks');
-    hamburger.addEventListener('click', () => navLinksEl.classList.toggle('open'));
-    navLinksEl.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinksEl.classList.remove('open')));
+    const $ = id => document.getElementById(id);
+    const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    window.addEventListener('scroll', () => {
-      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      const scrolled = (winScroll / height) * 100;
-      document.getElementById('scrollProgress').style.width = scrolled + '%';
+    /* menu */
+    const hamburger = $('hamburger'), navLinksEl = $('navLinks');
+    const setMenu = open => { navLinksEl.classList.toggle('open', open); hamburger.setAttribute('aria-expanded', open); };
+    hamburger.addEventListener('click', () => setMenu(!navLinksEl.classList.contains('open')));
+    navLinksEl.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+    /* guide: one clear tip per tap */
+    const lines = {
+      hero: ["Hi, I'm Pip! Tap me for quick facts about Eesha.", "Want the short version? Hit Download CV."],
+      about: ["Eesha studies Data Science at FAST-NUCES, class of 2027.", "Focus areas: ML, data engineering and visualization."],
+      experience: ["At DormData, Eesha audited 1,800+ coding problems.", "At STech.ai: ETL pipelines and Power BI dashboards.", "200+ defects triaged in Jira at DormData."],
+      skills: ["Core toolkit: Python, SQL, Excel, Power BI and Tableau."],
+      projects: ["6 projects here! Use the buttons to filter by type.", "Like one? Click View on GitHub to see the code."],
+      certifications: ["Click any certificate to verify it."],
+      achievements: ["Eesha served as a NaSCon Officer in 2026.", "Also took on NaSCon's 2025 data viz competition."],
+      github: ["Click View GitHub Profile to explore the code."],
+      contact: ["Click the email card to copy Eesha's address!", "LinkedIn works too. Say hello!"]
+    };
+    let tip = 0;
+    const say = () => { const list = lines[current || 'hero']; $('bubbleText').textContent = list[tip % list.length]; };
+    const guide = $('guide'), bunny = $('bunny');
+    const setGuide = (min, save) => {
+      guide.classList.toggle('min', min);
+      bunny.setAttribute('aria-expanded', !min);
+      if (save) try { localStorage.setItem('guideMin', min ? '1' : '0'); } catch (e) {}
+    };
+    let saved = null;
+    try { saved = localStorage.getItem('guideMin'); } catch (e) {}
+    setGuide(saved === null ? innerWidth < 700 : saved === '1');
+    $('guideMin').addEventListener('click', () => setGuide(true, true));
+    bunny.addEventListener('click', () => {
+      if (guide.classList.contains('min')) setGuide(false, true); else tip++;
+      say();
+      bunny.classList.remove('hop'); void bunny.offsetWidth; bunny.classList.add('hop');
     });
 
-    const sections = document.querySelectorAll('section[id]');
-    const navItems = document.querySelectorAll('.nav-links a');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          navItems.forEach(link => link.classList.remove('active'));
-          const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
-          if (active) active.classList.add('active');
-        }
-      });
-    }, { threshold: 0.35 });
-    sections.forEach(s => observer.observe(s));
+    /* scroll: progress, active nav, guide line */
+    const sections = [...document.querySelectorAll('section[id]')];
+    let current = '', ticking = false;
+    function onScroll() {
+      ticking = false;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      $('scrollProgress').style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+      let id = sections[0].id;
+      sections.forEach(s => { if (s.getBoundingClientRect().top <= innerHeight * 0.4) id = s.id; });
+      if (scrollY >= max - 4) id = 'contact';
+      if (id === current) return;
+      current = id;
+      tip = 0; say();
+      navLinksEl.querySelectorAll('a').forEach(a => a.classList.toggle('active', a.hash === '#' + id));
+    }
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
 
-    const faders = new IntersectionObserver(entries => {
-      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
+    /* reveal */
+    const faders = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); faders.unobserve(e.target); } }), { threshold: 0.08 });
     document.querySelectorAll('.fade-in').forEach(el => faders.observe(el));
+
+    /* project filter */
+    document.querySelectorAll('.filters button').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.filters button').forEach(b => b.setAttribute('aria-pressed', b === btn));
+      document.querySelectorAll('.project-card').forEach(card => {
+        const show = btn.dataset.filter === 'all' || card.dataset.cat === btn.dataset.filter;
+        card.hidden = !show;
+        card.classList.remove('pop');
+        if (show) { card.classList.add('visible'); void card.offsetWidth; card.classList.add('pop'); }
+      });
+    }));
+
+    /* copy email */
+    let toastTimer;
+    function toast(msg) {
+      const t = $('toast'); t.textContent = msg; t.classList.add('show');
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 2400);
+    }
+    function legacyCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      ta.remove(); return ok;
+    }
+    $('copyEmail').addEventListener('click', async e => {
+      const email = e.currentTarget.dataset.email;
+      let ok = false;
+      try { await navigator.clipboard.writeText(email); ok = true; } catch (err) { ok = legacyCopy(email); }
+      toast(ok ? 'Copied to clipboard! : )' : 'Copy failed. Email: ' + email);
+    });
+
+    /* certificate placeholder */
+    $('nasconCert').addEventListener('click', e => {
+      if (e.currentTarget.getAttribute('href') === '#') { e.preventDefault(); toast('Certificate coming soon ✿'); }
+    });
+
+    /* petals on hover */
+    function burst(el, x, y) {
+      for (let i = 0; i < 5; i++) {
+        const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        s.setAttribute('class', 'petal'); s.setAttribute('aria-hidden', 'true');
+        s.innerHTML = '<use href="#' + 'spark' + '" width="11" height="11"/>';
+        s.style.left = x + 'px'; s.style.top = y + 'px';
+        s.style.setProperty('--dx', (Math.random() * 70 - 35) + 'px');
+        s.style.setProperty('--dy', (-15 - Math.random() * 35) + 'px');
+        document.body.appendChild(s); setTimeout(() => s.remove(), 850);
+      }
+    }
+
+    if (finePointer && !calm) {
+      document.querySelectorAll('.btn-primary, .tilt').forEach(el => el.addEventListener('pointerenter', e => burst(el, e.clientX, e.clientY)));
+
+      /* card tilt */
+      document.querySelectorAll('.tilt').forEach(card => {
+        card.addEventListener('pointermove', e => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--ry', ((e.clientX - r.left) / r.width - 0.5) * 5 + 'deg');
+          card.style.setProperty('--rx', (0.5 - (e.clientY - r.top) / r.height) * 5 + 'deg');
+        });
+      });
+
+      /* cursor halo + hero parallax */
+      const halo = $('halo'), layers = document.querySelectorAll('.px');
+      let x = 0, y = 0, hx = 0, hy = 0, running = false;
+      function follow() {
+        hx += (x - hx) * 0.2; hy += (y - hy) * 0.2;
+        halo.style.transform = `translate3d(${hx}px, ${hy}px, 0)`;
+        running = Math.abs(x - hx) + Math.abs(y - hy) > 0.3;
+        if (running) requestAnimationFrame(follow);
+      }
+      addEventListener('pointermove', e => {
+        x = e.clientX; y = e.clientY;
+        halo.classList.add('on');
+        halo.classList.toggle('big', !!e.target.closest('a, button, .tilt, .about-card'));
+        if (!running) { running = true; requestAnimationFrame(follow); }
+        if (scrollY < innerHeight) layers.forEach(l => {
+          const d = +l.dataset.depth;
+          l.style.transform = `translate(${(x / innerWidth - 0.5) * -d}px, ${(y / innerHeight - 0.5) * -d}px)`;
+        });
+      }, { passive: true });
+      document.documentElement.addEventListener('pointerleave', () => halo.classList.remove('on'));
+    }
   </script>
 </body>
 </html>
