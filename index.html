@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eesha Emaan — Data Scientist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600&family=Lobster+Two:ital,wght@1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600&family=Oleo+Script:wght@700&display=swap" rel="stylesheet">
 <style>
   :root {
     /* Olive green + cream — matches the reference sample exactly */
@@ -1015,7 +1015,7 @@
   .hero-lineart { left: 14%; right: auto; width: 26%; min-width: 0; bottom: -2%; opacity: .85; }
   .hero-grid { max-width: none; padding-left: 40%; padding-right: 4%; }
   h1 .hi { display: block; font-size: .38em; margin-bottom: .3rem; }
-  h1 .name-accent { font-family: 'Lobster Two', 'Playfair Display', cursive; font-style: italic; font-weight: 700; text-transform: uppercase; white-space: nowrap; font-size: clamp(2.2rem, 5.4vw, 4.8rem); }
+  h1 .name-accent { font-family: 'Oleo Script', 'Lobster', cursive; font-style: normal; font-weight: 700; text-transform: none; letter-spacing: .01em; white-space: nowrap; font-size: clamp(2.2rem, 5.4vw, 4.8rem); }
   #about, #experience, #projects, #achievements, #contact { border-top: 6px solid var(--forest); }
   .section-label { color: var(--accent3); }
   @media (max-width: 1000px) {
@@ -1087,7 +1087,7 @@
         <div class="hero-header-row">
           <div class="hero-titles">
             <div class="hero-label">Open for related opportunities</div>
-            <h1><span class="hi">Hi, I'm</span> <span class="name-accent">Eesha Emaan</span></h1>
+            <h1><span class="name-accent">I'm Eesha</span></h1>
             <div class="hero-title-line italic">Data Scientist</div>
           </div>
           <div class="hero-side-image">
@@ -1097,7 +1097,7 @@
         <div class="hero-bio">
           <p>Final year <strong>Data Science student</strong> who loves the full data journey.</p>
           <p>Messy data → <strong>ETL pipelines</strong> → <strong>ML models</strong> → dashboards that actually make sense.</p>
-          <p>Turning raw data into decisions that matter : )</p>
+          <p>My goal? Turn raw data into decisions that matter : )</p>
         </div>
         <div class="hero-cta">
           <a href="#contact" class="btn-primary">Get in touch</a>
@@ -1371,8 +1371,7 @@
           </div>
           <ul class="exp-highlights"><li>Managed event operations, cross-team coordination, and participant workflows for NaSCon 2026.</li><li>Supported technical event execution and data/logistics tracking for smooth on-site delivery.</li></ul>
           <div class="exp-tags"><span class="exp-tag">Event Operations</span><span class="exp-tag">Team Leadership</span><span class="exp-tag">Coordination</span><span class="exp-tag">Logistics</span></div>
-          <!-- TODO: replace href="#" with your NaSCon certificate link -->
-          <a href="#" class="cert-badge" id="nasconCert">View Certificate ✿</a>
+          <a href="Eesha%20Emaan.pdf" target="_blank" rel="noopener" class="cert-badge" id="nasconCert">View Certificate ✿</a>
         </article>
         <div class="achieve-item"><div class="achieve-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 21h8M9 18h6"/></svg></div><div><p><strong>NaSCon 2025 Data Visualization Competition</strong></p><ul class="project-points"><li>Cleaned and explored a real-world dataset</li><li>Presented actionable charts and insights for a real business problem</li></ul></div></div>
       </div>
@@ -1416,8 +1415,8 @@
 
   
   <div class="guide" id="guide">
-    <div class="bubble" id="bubble"><span id="bubbleText" aria-live="polite">Hi, I'm Pip! Tap me for quick facts about Eesha.</span><button type="button" id="guideMin" aria-label="Minimize guide">×</button></div>
-    <button type="button" class="bunny" id="bunny" aria-label="Pip the penguin: show the next tip" aria-expanded="true">
+    <div class="bubble" id="bubble"><span id="bubbleText" aria-live="polite">Welcome to the album of skills and work!</span><button type="button" id="guideMin" aria-label="Minimize guide">×</button></div>
+    <button type="button" class="bunny" id="bunny" aria-label="Pingu the penguin: show the next tip" aria-expanded="true">
       <svg viewBox="0 0 90 100" aria-hidden="true">
         <ellipse class="foot" cx="33" cy="92" rx="11" ry="5"/><ellipse class="foot" cx="57" cy="92" rx="11" ry="5"/>
         <path class="coat flap" d="M19 50C6 57 4 72 9 76c6 1 12-7 15-16z"/>
@@ -1447,15 +1446,15 @@
 
     /* guide: one clear tip per tap */
     const lines = {
-      hero: ["Hi, I'm Pip! Tap me for quick facts about Eesha.", "Want the short version? Hit Download CV."],
-      about: ["Eesha studies Data Science at FAST-NUCES, class of 2027.", "Focus areas: ML, data engineering and visualization."],
-      experience: ["At DormData, Eesha audited 1,800+ coding problems.", "At STech.ai: ETL pipelines and Power BI dashboards.", "200+ defects triaged in Jira at DormData."],
-      skills: ["Core toolkit: Python, SQL, Excel, Power BI and Tableau."],
-      projects: ["6 projects here! Use the buttons to filter by type.", "Like one? Click View on GitHub to see the code."],
-      certifications: ["Click any certificate to verify it."],
-      achievements: ["Eesha served as a NaSCon Officer in 2026.", "Also took on NaSCon's 2025 data viz competition."],
-      github: ["Click View GitHub Profile to explore the code."],
-      contact: ["Click the email card to copy Eesha's address!", "LinkedIn works too. Say hello!"]
+      hero: ["Welcome to the album of skills and work!", "Tap me anytime for a quick tip."],
+      about: ["Who is Eesha? : )", "Final year Data Science student at FAST-NUCES."],
+      experience: ["Have a look at Eesha's experience!", "1,800+ coding problems audited at DormData."],
+      skills: ["Look what she has worked with so far!"],
+      projects: ["Now have a look at the projects!", "Use the buttons to filter by type."],
+      certifications: ["Click a card to verify it."],
+      achievements: ["Beyond class: NaSCon officer and competitor."],
+      github: ["Peek at the code on GitHub!"],
+      contact: ["Say hi! Click the email card to copy it."]
     };
     let tip = 0;
     const say = () => { const list = lines[current || 'hero']; $('bubbleText').textContent = list[tip % list.length]; };
@@ -1529,10 +1528,6 @@
       toast(ok ? 'Copied to clipboard! : )' : 'Copy failed. Email: ' + email);
     });
 
-    /* certificate placeholder */
-    $('nasconCert').addEventListener('click', e => {
-      if (e.currentTarget.getAttribute('href') === '#') { e.preventDefault(); toast('Certificate coming soon ✿'); }
-    });
 
     /* petals on hover */
     function burst(el, x, y) {
